@@ -5,21 +5,21 @@
 class DygmaIndicator < Formula
   desc "Simple CLI utility to get the battery level of Dygma keyboards"
   homepage "https://github.com/coolapso/dygma-indicator"
-  version "1.1.2"
+  version "1.1.3"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.2/dygma-indicator_1.1.2_darwin_amd64.tar.gz"
-      sha256 "b254592b8c0198f1e586a770924529c2e081a5c05d0bb9dca7700c6acc2e9fe8"
+      url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.3/dygma-indicator_1.1.3_darwin_amd64.tar.gz"
+      sha256 "43502cafb29fa7bdadc5cbcb20cd96197900ac4742d57491a4c3fcc7c8019f4f"
 
       def install
         bin.install "dygma-indicator"
       end
     end
     on_arm do
-      url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.2/dygma-indicator_1.1.2_darwin_arm64.tar.gz"
-      sha256 "f33da1a7fc1bed870d994c140975c418c9a3d081e4fad477211150cd8467dfe5"
+      url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.3/dygma-indicator_1.1.3_darwin_arm64.tar.gz"
+      sha256 "bfae36918227f1643df11e90f03232c23e900a2a2caecda9a47460e659a58111"
 
       def install
         bin.install "dygma-indicator"
@@ -30,8 +30,8 @@ class DygmaIndicator < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.2/dygma-indicator_1.1.2_linux_amd64.tar.gz"
-        sha256 "1da718603881a9049707d9539cb3cdeb3fc15793c5103d9cc9b34fd0be4aff22"
+        url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.3/dygma-indicator_1.1.3_linux_amd64.tar.gz"
+        sha256 "cb4cc6dd38dc7fb41a7e4bf4169e42009b510708943da09ceae3d70c89bd98f2"
 
         def install
           bin.install "dygma-indicator"
@@ -40,8 +40,8 @@ class DygmaIndicator < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.2/dygma-indicator_1.1.2_linux_arm64.tar.gz"
-        sha256 "f84002f1a28900205e803af7f66ef6af6f55a26f08916873a449a7fefcfcd0f5"
+        url "https://github.com/coolapso/dygma-indicator/releases/download/v1.1.3/dygma-indicator_1.1.3_linux_arm64.tar.gz"
+        sha256 "006fc8075f224a3173cbedbfa3f9e20c3309323f69761dc78b2b324d9e664489"
 
         def install
           bin.install "dygma-indicator"
